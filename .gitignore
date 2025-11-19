@@ -1,0 +1,39 @@
+# Python 虚拟环境
+kinect_eye/
+venv/
+env/
+ENV/
+
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 测试和覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志和临时文件
+*.log
+*.tmp
+*.bak
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pykinect2 生成的缓存
+*.pyc
